@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' blob: data:; base-uri 'none'; form-action 'none'">
+<title>LinkedIn Wrapped 26</title>
+<meta name="description" content="Make your own 2026 Wrapped carousel for LinkedIn. Your AI chatbot asks the questions and writes the slides.">
+<meta property="og:title" content="LinkedIn Wrapped 26">
+<meta property="og:description" content="Your AI chatbot asks a few questions and writes your year. You add photos and post it.">
+<meta property="og:image" content="https://mithilyr.github.io/Linkedin-Wrapped-26/docs/cover.png">
+<link rel="icon" href="docs/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="intro">
+    <h1>Your 2026, wrapped for LinkedIn</h1>
+    <p>Your AI chatbot asks a few questions and writes the slides. You add photos and download a carousel. It’s free, with no account.</p>
+    <div class="row">
+      <button type="button" class="main copy-prompt">Copy the prompt</button>
+      <button type="button" id="example">Try an example</button>
+      <button type="button" id="resume" hidden>Open my last one</button>
+    </div>
+  </div>
+  <div class="fan" aria-hidden="true"><canvas id="ex1" width="540" height="675"></canvas><canvas id="ex2" width="540" height="675"></canvas><canvas id="ex0" width="540" height="675"></canvas></div>
+</header>
+<main>
+  <section>
+    <h2><span>1</span>Talk to your chatbot</h2>
+    <p>Copy the prompt, paste it into a new chat and send it. It asks for your CV, LinkedIn, GitHub and portfolio, then a few short questions about your year. You can skip any of them.</p>
+    <div class="row">
+      <button type="button" class="main copy-prompt">Copy the prompt</button>
+      <a href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT</a>
+      <a href="https://claude.ai/new" target="_blank" rel="noopener">Open Claude</a>
+      <a href="https://gemini.google.com/" target="_blank" rel="noopener">Open Gemini</a>
+    </div>
+    <details><summary>Read the prompt</summary><pre id="prompt" tabindex="0"></pre></details>
+  </section>
+  <section>
+    <h2><span>2</span>Paste the answer</h2>
+    <p>At the end, your chatbot gives you a block of code. Copy all of it and paste it here.</p>
+    <label for="answer" class="sr">Your chatbot’s answer</label>
+    <textarea id="answer" rows="6" spellcheck="false" placeholder="Paste the code block here"></textarea>
+    <div id="problem" role="alert" hidden>
+      <p>That answer can’t be read. Part of it may be missing. Send this message to your chatbot, then paste the new answer.</p>
+      <button type="button" id="copy-fix">Copy the message</button>
+    </div>
+    <div class="row"><button type="button" class="main" id="go">Make my slides</button></div>
+  </section>
+  <section id="make" hidden>
+    <h2><span>3</span>Add your photos</h2>
+    <p>Tap a picture to add your own. Any you leave empty keep their drawing. Check every word, because chatbots make mistakes.</p>
+    <div class="row" id="looks" role="group" aria-label="Look"></div>
+    <div id="slides"></div>
+    <div class="row"><button type="button" class="main" id="download">Download my PDF</button></div>
+    <p id="status" role="status"></p>
+  </section>
+  <section id="post" hidden>
+    <h2><span>4</span>Post it</h2>
+    <ol>
+      <li>Start a post on LinkedIn, press <b>+</b> or <b>More</b>, then <b>Add a document</b>.</li>
+      <li>Choose your PDF and give it a title.</li>
+      <li>Paste the caption. Type <b>@</b> before each name to tag people.</li>
+    </ol>
+    <label for="caption">Your caption</label>
+    <textarea id="caption" rows="10"></textarea>
+    <p id="tags"></p>
+    <div class="row"><button type="button" id="copy-caption">Copy the caption</button></div>
+  </section>
+</main>
+<footer>
+  <p><b>Your privacy.</b> This page works inside your browser. Your answer and photos are never uploaded by it, and the words are saved only on this device. Your chatbot does see what you give it, so remove your phone number and address from your CV first.</p>
+  <p>Made by <a href="https://github.com/mithilyr">Mithil Rajapakse</a>. <a href="https://github.com/mithilyr/Linkedin-Wrapped-26">Code on GitHub</a>, MIT licence. Not connected with LinkedIn.</p>
+</footer>
+<script src="prompt.js"></script>
+<script src="draw.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
