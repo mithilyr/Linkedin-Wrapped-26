@@ -7,16 +7,16 @@
   const EXAMPLE = {
     name: 'Amaya', year: 2026, look: 'candy',
     slides: [
-      { type: 'cover', title: "Amaya's 2026, wrapped", line: 'Spreadsheets in January. Robots in December.', photos: [{ idea: 'a clear photo of you', note: 'data person (allegedly)' }, { idea: 'your first office', note: '' }, { idea: 'the robot on the table', note: '' }] },
-      { type: 'story', title: 'The year started in a spreadsheet', text: 'I was a data intern at a tea company. My job was one very large file and a lot of patience.', photos: [{ idea: 'the view from your desk', note: 'my office window' }, { idea: 'the team at the office', note: 'they knew every shortcut' }] },
-      { type: 'steps', title: 'How a spreadsheet became a robot', steps: ['The file took two hours to update, every single week.', 'I got bored and wrote a script to do it.', 'Someone asked: can it move real boxes too?', 'It could not. So I joined the robotics club.'], photos: [] },
-      { type: 'win', title: 'First contest. Third place.', text: 'Our robot missed one turn and hit the judge’s table. The judge was very kind.', photos: [{ idea: 'you on stage with the prize', note: '' }, { idea: 'the robot before the race', note: 'before' }, { idea: 'the team with the medal', note: 'after' }] },
+      { type: 'cover', title: "Amaya's 2026, wrapped", line: 'Spreadsheets in January. Robots in December.', photos: [{ idea: 'a clear photo of you', note: 'hello, that’s me' }, { idea: 'your first office', note: '' }, { idea: 'the robot on the table', note: '' }] },
+      { type: 'story', title: 'The year started in a spreadsheet', text: 'I was a data intern at a tea company. One very large file, one great team, and more tea than I can count.', photos: [{ idea: 'the view from your desk', note: 'my office window' }, { idea: 'the team at the office', note: 'they knew every shortcut' }] },
+      { type: 'steps', title: 'How a spreadsheet became a robot', steps: ['The file took two hours to update, every single week.', 'So I wrote a script that does it in a minute.', 'Someone asked: can it move real boxes too?', 'Great question. I joined the robotics club.'], photos: [] },
+      { type: 'win', title: 'First contest. Third place.', text: 'Four of us, one robot, and the loudest cheer in the hall.', photos: [{ idea: 'you on stage with the prize', note: '' }, { idea: 'the robot before the race', note: 'before' }, { idea: 'the team with the medal', note: 'after' }] },
       { type: 'projects', title: 'Things I built', items: [{ name: 'Tea Tracker', about: 'two hours of work in a minute', team: false, idea: 'a screenshot of the app' }, { name: 'Boxy', about: 'a robot that follows a line', team: true, idea: 'the robot' }, { name: 'Bus Buddy', about: 'tells me when to run', team: false, idea: 'a screenshot of it' }] },
-      { type: 'numbers', title: 'The year in numbers', items: [{ value: '31', label: 'job applications sent' }, { value: '4', label: 'replies' }, { value: '1', label: 'yes, and that is enough' }], text: 'Most of the year was quiet waiting. I kept building anyway.' },
+      { type: 'numbers', title: 'The year in numbers', items: [{ value: '3', label: 'projects built and finished' }, { value: '12', label: 'Saturdays at the robotics club' }, { value: '1', label: 'medal on my wall' }], text: 'And a lot of new friends along the way.' },
       { type: 'thanks', title: 'I did not do this alone', text: 'Thank you for the lifts, the lunches and the late calls.', names: ['Ruwan', 'Dilini', 'Mr. Perera', 'the robotics club'], photos: [{ idea: 'a group photo with friends', note: 'same table, every Friday' }] },
-      { type: 'outro', title: '2027, go easy on me', plans: [{ when: 'Feb', what: 'Final year begins' }, { when: 'June', what: 'Boxy learns to turn' }], question: 'What surprised you this year?', link: 'amaya.example', photos: [{ idea: 'you and the team', note: 'thanks for reading' }] }
+      { type: 'outro', title: '2027 is going to be fun', plans: [{ when: 'Feb', what: 'Final year begins' }, { when: 'June', what: 'Boxy gets an upgrade' }], question: 'What was your best day this year?', link: 'amaya.example', photos: [{ idea: 'you and the team', note: 'thanks for reading' }] }
     ],
-    caption: 'I started 2026 with a spreadsheet. I am ending it with a robot that hits tables.\n\nNone of this was the plan.\n\nThank you Ruwan, Dilini and Mr. Perera.\n\nWhat surprised you this year?\n\n#2026Wrapped',
+    caption: 'I started 2026 with a spreadsheet. I am ending it with a robot.\n\nWhat a year.\n\nThank you Ruwan, Dilini and Mr. Perera, for building it with me.\n\n2027 is going to be fun.\n\nWhat was your best day this year?\n\n#2026Wrapped',
     tag: ['Ruwan', 'Dilini', 'Mr. Perera']
   };
 

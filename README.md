@@ -2,6 +2,8 @@
 
 **Make your own "2026 Wrapped" carousel for LinkedIn. Your AI chatbot asks a few questions and writes the slides. You add photos and post it.**
 
+It looks back on the good parts: what you built, what you tried for the first time, and the people who made it fun.
+
 ### [Open the page and start](https://mithilyr.github.io/Linkedin-Wrapped-26/)
 
 It's free. There is no account, no install and no API key. It works with ChatGPT, Claude, Gemini or any other chatbot.
@@ -27,7 +29,9 @@ It's free. There is no account, no install and no API key. It works with ChatGPT
 | **GitHub** | Your username. If your chatbot can't open web pages, paste your project names. |
 | **Portfolio or other links** | Your website, Behance, Kaggle, certificates, anything you're proud of. |
 
-Then it asks a few short things: where you were in January, what you're proudest of, what went wrong, who helped you, and what's next.
+Then it asks a few short things: where you were in January, what you're proudest of, what was the most fun, who helped you, and what you're looking forward to.
+
+The prompt asks for a happy, confident tone. Want a different mood? Just tell your chatbot.
 
 You don't need all of these. No GitHub? Skip it.
 
